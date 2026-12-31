@@ -1,0 +1,3 @@
+1. conflict chỉ xảy ra khi hai nhánh cùng sửa một đoạn code
+2. Xử lý conflict bằng cách bấm accept current change để giữ nhánh đang đứng ở main và bổ sung bằng cách bấm git add và git commit để bổ sung thêm
+3. Sửa brach rồi mới tạo PR thay vì sửa thằng main vì nếu có lỗi thì chỉ lỗi ở nhánh branch mà không ảnh hưởng trên main chạy cho cả team. Nhánh PR còn cho người khác xem để góp ý trước khi đẩy lên main
